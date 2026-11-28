@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Dataset (stays local)
+Batch 1/
+data/*
+!data/.gitkeep
+
+# Outputs and logs
+outputs/
+logs/
+*.log
+
+# Notebooks and tool caches
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
